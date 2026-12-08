@@ -3,10 +3,10 @@
 # Équipe de 3 : la même personne remplace @LOGIN_INFRA et @LOGIN_OPS.
 
 # Rôle 1 — API
-/api/                    @LOGIN_API
+/api/                    @florian-mouniama
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @ghiles-19
 
 # Rôle 3 — Plateforme
 /infra/                  @mghlouci
@@ -18,6 +18,7 @@
 /observability/          @mghlouci
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @mghlouci
-/tests/                  @LOGIN_API @LOGIN_WORKER @mghlouci
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @mghlouci
+
+/docs/                   @florian-mouniama @ghiles-19 @mghlouci
+/tests/                  @florian-mouniama @ghiles-19 @mghlouci
+/RENDU.md                @florian-mouniama @ghiles-19 @mghlouci

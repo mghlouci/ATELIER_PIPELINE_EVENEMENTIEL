@@ -6,8 +6,8 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @florian-mouniama | API | Mouniama Florian |
+| @ghiles-19 | Worker | Samah Lounes |
 | @mghlouci | Plateforme | Ghlouci Merwan |
 | @mghlouci | CI & Ops | Ghlouci Merwan |
 
