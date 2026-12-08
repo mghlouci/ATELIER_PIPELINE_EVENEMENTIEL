@@ -1,15 +1,15 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : La masia
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/mghlouci/ATELIER_PIPELINE_EVENEMENTIEL
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
-| @ghiles-19 | Worker | Lounes Samah |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @florian-mouniama | API | Mouniama Florian |
+| @ghiles-19 | Worker | Samah Lounes |
+| @mghlouci | Plateforme | Ghlouci Merwan |
+| @mghlouci | CI & Ops | Ghlouci Merwan |
 
 <!--
 Règles :
