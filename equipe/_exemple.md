@@ -1,11 +1,11 @@
-# Fiche individuelle — @Florian-Mouniama
+# Fiche individuelle — @<login>
 
-> Copiez ce fichier en `equipe/Florian-Mouniama.md` (séquence 0) et complétez-le au fil de l'atelier.
+> Copiez ce fichier en `equipe/<votre-login>.md` (séquence 0) et complétez-le au fil de l'atelier.
 > Cette fiche compte dans votre note individuelle : soyez précis et honnête.
 
 ## Rôle(s)
 
-<!-- API >
+<!-- API / Worker / Plateforme / CI & Ops -->
 
 ## Ce que j'ai livré
 
